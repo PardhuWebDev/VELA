@@ -1,8 +1,10 @@
 ﻿# Python
 venv/
+venv312/
 __pycache__/
 *.pyc
 .env
+backend.log
 
 # Node
 ui-web/node_modules/
@@ -10,6 +12,7 @@ ui-web/dist/
 
 # Output files
 output/
+test_final.wav
 
 # Test files
 test_ollama.py

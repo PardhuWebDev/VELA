@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 
-const API = "https://vela-dcj1.onrender.com/process";
+const API = "http://localhost:8000/process";
 
 export default function App() {
   const [status, setStatus] = useState("idle");
