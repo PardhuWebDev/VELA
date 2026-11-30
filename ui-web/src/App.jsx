@@ -1,6 +1,7 @@
 import { useState, useRef } from "react";
 
-const API = "http://localhost:8000/process";
+const API = import.meta.env.VITE_API_URL
+  || (import.meta.env.DEV ? "http://localhost:8000/process" : "https://vela-dcj1.onrender.com/process");
 
 export default function App() {
   const [status, setStatus] = useState("idle");
