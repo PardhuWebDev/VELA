@@ -1,0 +1,7 @@
+{
+  "name": "vela",
+  "private": true,
+  "scripts": {
+    "build": "cd ui-web && npm install && npm run build"
+  }
+}
