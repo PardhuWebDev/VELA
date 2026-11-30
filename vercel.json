@@ -1,5 +1,4 @@
 {
-  "framework": "vite",
-  "buildCommand": "npm run build",
-  "outputDirectory": "dist"
+  "buildCommand": "cd ui-web && npm install && npm run build",
+  "outputDirectory": "ui-web/dist"
 }
