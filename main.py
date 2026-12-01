@@ -5,7 +5,7 @@ from app.stt import transcribe
 from app.intent import classify_intent
 from app.executor import execute
 
-app = FastAPI(title="VELA - Voice Enabled Local Agent")
+app = FastAPI(title="VELA - Voice Enabled Local Agent", root_path="/api")
 
 app.add_middleware(
     CORSMiddleware,
