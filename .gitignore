@@ -17,3 +17,5 @@ test_final.wav
 # Test files
 test_ollama.py
 ui.py
+
+.vercel

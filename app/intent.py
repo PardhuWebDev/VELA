@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+client = Groq(api_key=os.getenv("GROQ_API_KEY") or os.getenv("VITE_GROQ_API_KEY"))
 
 SYSTEM_PROMPT = """You are an intent classifier for a voice-controlled AI agent.
 Given a user's transcribed speech, classify the intent into one or more of these exact values:
