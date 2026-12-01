@@ -193,20 +193,6 @@ export default function App() {
           boxSizing: "border-box",
         }}
       >
-        <div
-          style={{
-            width: 32,
-            height: 32,
-            borderRadius: 10,
-            background: COLORS.accent,
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            boxShadow: "0 0 20px rgba(168, 85, 247, 0.3)",
-          }}
-        >
-          <span style={{ fontSize: 18 }}>✨</span>
-        </div>
         <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.1 }}>
           <span
             style={{
