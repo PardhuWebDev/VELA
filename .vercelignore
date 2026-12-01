@@ -1,0 +1,41 @@
+# Python
+venv/
+venv312/
+__pycache__/
+*.pyc
+.env
+backend.log
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+ui-web/node_modules/
+ui-web/dist/
+
+# Build artifacts
+output/
+test_final.wav
+
+# Test files
+test_ollama.py
+ui.py
+
+# Vercel internals
+.vercel
+
+# Git
+.git/
+.gitignore
+*.md
+!README.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+*~
