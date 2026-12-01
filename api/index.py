@@ -1,8 +1,9 @@
 import sys, os
-sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
+sys.path.append(os.getcwd())
 
-from mangum import Mangum
 from main import app
+from mangum import Mangum
 
-# Vercel Python serverless handler (ASGI → HTTP via Mangum)
+app = app # Ensure app is exported
+
 handler = Mangum(app)

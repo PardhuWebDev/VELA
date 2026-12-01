@@ -23,7 +23,7 @@ async def process_audio(
     audio: UploadFile = File(...),
     use_groq: bool = Form(False)
 ):
-    with tempfile.NamedTemporaryFile(delete=False, suffix=os.path.splitext(audio.filename)[1]) as tmp:
+    with tempfile.NamedTemporaryFile(delete=False, suffix=".webm") as tmp:
         shutil.copyfileobj(audio.file, tmp)
         tmp_path = tmp.name
 
@@ -38,5 +38,7 @@ async def process_audio(
             "action": result["message"],
             "output": result["output"]
         }
+    except Exception as e:
+        return {"error": str(e), "status": "error"}
     finally:
         os.unlink(tmp_path)

@@ -8,7 +8,7 @@ def transcribe(audio_path: str, use_groq: bool = True) -> str:
     with open(audio_path, "rb") as f:
         transcription = client.audio.transcriptions.create(
             model="whisper-large-v3",
-            file=f,
+            file=("recording.webm", f),
             response_format="text"
         )
     return transcription.strip()
