@@ -1,5 +1,8 @@
-from fastapi import FastAPI
-from main import app as main_app
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 
-# Expose the main FastAPI app for Vercel serverless functions
-app = main_app
+from mangum import Mangum
+from main import app
+
+# Vercel Python serverless handler (ASGI → HTTP via Mangum)
+handler = Mangum(app)
