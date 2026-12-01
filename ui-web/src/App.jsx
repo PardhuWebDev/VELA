@@ -103,14 +103,15 @@ export default function App() {
       </div>
 
       {/* Body */}
-      <div style={{ flex: 1, display: "flex", overflow: "hidden" }}>
+      <div style={{ flex: 1, display: "flex", flexDirection: "column", overflow: "hidden" }}>
 
         {/* Left Panel */}
         <div style={{
-          width: hasOutput ? 340 : "100%",
+          width: "100%",
           maxWidth: hasOutput ? 340 : 480,
-          margin: hasOutput ? "0" : "0 auto",
-          borderRight: hasOutput ? "1px solid rgba(255,255,255,0.07)" : "none",
+          margin: hasOutput ? "0 auto" : "0",
+          borderRight: "none",
+          borderBottom: hasOutput ? "1px solid rgba(255,255,255,0.07)" : "none",
           padding: "32px 24px",
           overflowY: "auto", flexShrink: 0,
           display: "flex", flexDirection: "column", gap: 20,
@@ -142,7 +143,11 @@ export default function App() {
               <input ref={fileRef} type="file" accept="audio/*" onChange={handleFileUpload} style={{ display: "none" }} />
             </div>
 
-            {audioURL && <audio controls src={audioURL} style={{ width: "100%", height: 32, borderRadius: 8, opacity: 0.7, marginBottom: 8 }} />}
+            {audioURL && (
+              <div style={{ width: "100%", height: 32, borderRadius: 8, opacity: 0.7, marginBottom: 8, position: "relative" }}>
+                <audio controls src={audioURL} style={{ width: "100%", height: 32 }} />
+              </div>
+            )}
 
             {audioFile && (
               <div style={{ display: "flex", alignItems: "center", gap: 7, padding: "7px 11px", background: "rgba(255,255,255,0.04)", borderRadius: 9, border: "1px solid rgba(255,255,255,0.07)" }}>
