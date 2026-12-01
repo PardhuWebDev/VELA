@@ -1,4 +1,7 @@
 {
   "buildCommand": "cd ui-web && npm install && npm run build",
-  "outputDirectory": "ui-web/dist"
+  "outputDirectory": "ui-web/dist",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index.py" }
+  ]
 }
